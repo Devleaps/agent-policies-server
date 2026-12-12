@@ -2,6 +2,8 @@
 name = "re-internal-agent-policies"
 version = "1.0.0"
 requires-python = ">=3.12"
+license = "EUPL-1.2"
+license-files = ["LICENSE"]
 
 dependencies = [
     "bashlex>=0.18",

@@ -126,3 +126,8 @@ Clients enable bundles via `--bundle` flags when connecting to the server.
 ## Documentation
 
 - `docs/writing-rego-policies.md` - Complete guide to writing Rego policies
+
+## Licence
+
+Copyright Devleaps B.V. Licensed under the European Union Public Licence 1.2 (EUPL-1.2): see [LICENSE](LICENSE).
+Dependencies keep their own licences.
